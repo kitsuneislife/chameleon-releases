@@ -5,33 +5,35 @@
   </picture>
 </p>
 
-<p align="center">Ajudante gratuito para <a href="https://www.roblox.com/games/135338626509366/Eleons">Eleons</a>, no Windows.<br>Ele lê a janela do jogo e mostra o que fazer. Quem joga é você.</p>
+<p align="center">A free helper for <a href="https://www.roblox.com/games/135338626509366/Eleons">Eleons</a>, on Windows.<br>It reads the game's window and shows what to do. You do the playing.</p>
 
 <p align="center">
-  <img alt="Versão" src="https://img.shields.io/github/v/release/kitsuneislife/chameleon-releases?style=flat-square&label=vers%C3%A3o&color=1f5fc4">
-  <img alt="Downloads" src="https://img.shields.io/github/downloads/kitsuneislife/chameleon-releases/Chameleon-Setup.exe?style=flat-square&label=downloads&color=1f5fc4&displayAssetName=false">
-  <img alt="Windows" src="https://img.shields.io/badge/windows-1f5fc4?style=flat-square">
-  <img alt="Grátis" src="https://img.shields.io/badge/gr%C3%A1tis-1f5fc4?style=flat-square">
+  <img alt="Latest version" src="https://raw.githubusercontent.com/kitsuneislife/chameleon-releases/badges/version.svg">
+  <img alt="Downloads" src="https://raw.githubusercontent.com/kitsuneislife/chameleon-releases/badges/downloads.svg">
+  <img alt="Windows" src="https://raw.githubusercontent.com/kitsuneislife/chameleon-releases/badges/windows.svg">
+  <img alt="Free" src="https://raw.githubusercontent.com/kitsuneislife/chameleon-releases/badges/free.svg">
 </p>
 
-<p align="center"><a href="https://github.com/kitsuneislife/chameleon-releases/releases/latest/download/Chameleon-Setup.exe"><img src="images/download.png" width="240" alt="Baixar para Windows"></a></p>
+<p align="center"><a href="https://github.com/kitsuneislife/chameleon-releases/releases/latest/download/Chameleon-Setup.exe"><img src="images/download.png" width="240" alt="Download for Windows"></a></p>
 
-<p align="center"><img src="images/cover.png" width="880" alt="O Chameleon na página Agora, com dois painéis que ficam sobre o jogo: um duelo e uma captura"></p>
+<p align="center"><img src="images/cover.png" width="880" alt="Chameleon on its Now page, with two panels that sit over the game: a duel and a catch"></p>
 
-Na batalha, ele diz se é hora de capturar, duelar ou fugir, qual golpe usar e quem colocar. Fora dela, mostra o que falta na Pedia, onde caçar e como está o seu time.
+In a battle, it says whether to catch, duel or run, which skill to use and who to send in. Outside of one, it shows what is missing from your Pedia, where to hunt and how your party is doing.
 
-## Instalar
+## Install
 
-1. Baixe e abra o `Chameleon-Setup.exe`. São cerca de 330 MB, e uns 790 MB depois de instalado.
-2. O Windows avisa que o editor é desconhecido, porque o app não tem assinatura digital. Clique em **Mais informações** e em **Executar assim mesmo**.
-3. Ele instala e abre sozinho. Depois disso, ele se atualiza.
+1. Download and open `Chameleon-Setup.exe`. It is about 330 MB, and about 790 MB once installed.
+2. Windows warns that the publisher is unknown, because the app has no digital signature. Click **More info**, then **Run anyway**.
+3. It installs and opens by itself. From then on, it keeps itself up to date.
 
-Funciona com o jogo em inglês e a janela em 16:9.
+It works with the game in English and the window in 16:9.
+
+Version 0.1.0 is in Portuguese only. From the next version on, the app opens in English and Portuguese is in its settings.
 
 ---
 
 <p align="center"><sub>
-  <a href="TERMOS.md">Termos de uso</a> · <a href="PRIVACIDADE.md">Privacidade</a><br>
-  Feito por fã, sem ligação com a Eleon Co., a Roblox ou o EleonDB.<br>
+  <a href="TERMS.md">Terms of use</a> · <a href="PRIVACY.md">Privacy</a><br>
+  Made by a fan, with no link to Eleon Co., Roblox or EleonDB.<br>
   Data source: EleonDB (https://eleondb.com)
 </sub></p>

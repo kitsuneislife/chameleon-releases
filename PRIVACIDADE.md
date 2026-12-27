@@ -1,6 +1,6 @@
 # Privacidade do Chameleon
 
-Atualizado em 27/12/2026.
+Atualizado em 27/12/2026. [In English](PRIVACY.md)
 
 **Resumo: o que o Chameleon aprende fica no seu computador. Não tem conta, anúncio nem rastreamento.**
 

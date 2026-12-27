@@ -1,6 +1,6 @@
 # Termos de uso do Chameleon
 
-Atualizado em 27/12/2026.
+Atualizado em 27/12/2026. [In English](TERMS.md)
 
 O Chameleon é um ajudante gratuito para Eleons, feito por um fã (kitsuneislife). Ao instalar ou usar, você concorda com estes termos.
 
