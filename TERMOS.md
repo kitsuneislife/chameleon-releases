@@ -7,7 +7,7 @@ O Chameleon é um ajudante gratuito para Eleons, feito por um fã (kitsuneislife
 ## O que ele é
 
 - Ele lê a imagem da janela do jogo e mostra conselhos. Ele não aperta teclas, não clica, não lê a memória do jogo e não altera o jogo.
-- Ele **não é** afiliado, aprovado nem patrocinado pela Eleon Co., pela Roblox ou pelo EleonDB. Os nomes e as marcas são dos seus donos.
+- Ele **não é** afiliado, aprovado nem patrocinado pela Eleon Co., pela Roblox ou pelo EleonDB. Os nomes, as marcas e a imagem do mapa do jogo são dos seus donos.
 
 ## Dados do jogo
 

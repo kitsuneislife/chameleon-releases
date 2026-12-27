@@ -7,7 +7,7 @@ Chameleon is a free helper for Eleons, made by a fan (kitsuneislife). By install
 ## What it is
 
 - It reads the picture of the game's window and shows advice. It does not press keys, click, read the game's memory or change the game.
-- It is **not** affiliated with, approved or sponsored by Eleon Co., Roblox or EleonDB. Names and trademarks belong to their owners.
+- It is **not** affiliated with, approved or sponsored by Eleon Co., Roblox or EleonDB. Names, trademarks and the picture of the game's map belong to their owners.
 
 ## Game data
 

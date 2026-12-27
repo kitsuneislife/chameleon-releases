@@ -26,7 +26,7 @@ In a battle, it says whether to catch, duel or run, which skill to use and who t
 
 It works with the game in English and the window in 16:9.
 
-Version 0.1.0 is in Portuguese only. From the next version on, the app opens in English and Portuguese is in its settings.
+The app opens in English. Portuguese is in its settings.
 
 ---
 
