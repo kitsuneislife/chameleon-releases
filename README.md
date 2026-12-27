@@ -8,10 +8,10 @@
 <p align="center">A free helper for <a href="https://www.roblox.com/games/135338626509366/Eleons">Eleons</a>, on Windows.<br>It reads the game's window and shows what to do. You do the playing.</p>
 
 <p align="center">
-  <img alt="Latest version" src="https://raw.githubusercontent.com/kitsuneislife/chameleon-releases/badges/version.svg">
-  <img alt="Downloads" src="https://raw.githubusercontent.com/kitsuneislife/chameleon-releases/badges/downloads.svg">
-  <img alt="Windows" src="https://raw.githubusercontent.com/kitsuneislife/chameleon-releases/badges/windows.svg">
-  <img alt="Free" src="https://raw.githubusercontent.com/kitsuneislife/chameleon-releases/badges/free.svg">
+  <img alt="Latest version" src="https://img.shields.io/github/v/release/kitsuneislife/chameleon-releases?style=for-the-badge&amp;label=version&amp;color=2ea44f&amp;logo=github&amp;logoColor=white">
+  <img alt="Downloads" src="https://img.shields.io/github/downloads/kitsuneislife/chameleon-releases/total?style=for-the-badge&amp;color=0078D4&amp;logo=github&amp;logoColor=white">
+  <img alt="Windows" src="https://img.shields.io/badge/Windows-0078D6?style=for-the-badge">
+  <img alt="Free" src="https://img.shields.io/badge/free-8A2BE2?style=for-the-badge">
 </p>
 
 <p align="center"><a href="https://github.com/kitsuneislife/chameleon-releases/releases/latest/download/Chameleon-Setup.exe"><img src="images/download.png" width="240" alt="Download for Windows"></a></p>
