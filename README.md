@@ -9,7 +9,7 @@
 
 <p align="center">
   <img alt="Versão" src="https://img.shields.io/github/v/release/kitsuneislife/chameleon-releases?style=flat-square&label=vers%C3%A3o&color=1f5fc4">
-  <img alt="Downloads" src="https://img.shields.io/github/downloads/kitsuneislife/chameleon-releases/Chameleon-Setup.exe?style=flat-square&label=downloads&color=1f5fc4">
+  <img alt="Downloads" src="https://img.shields.io/github/downloads/kitsuneislife/chameleon-releases/Chameleon-Setup.exe?style=flat-square&label=downloads&color=1f5fc4&displayAssetName=false">
   <img alt="Windows" src="https://img.shields.io/badge/windows-1f5fc4?style=flat-square">
   <img alt="Grátis" src="https://img.shields.io/badge/gr%C3%A1tis-1f5fc4?style=flat-square">
 </p>
